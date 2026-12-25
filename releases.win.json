@@ -2,6 +2,28 @@
     "Assets":  [
                    {
                        "PackageId":  "Guha",
+                       "Version":  "0.1.1",
+                       "Type":  "Delta",
+                       "FileName":  "Guha-0.1.1-delta.nupkg",
+                       "SHA1":  "DCBDA278FE1CE5764E2386AA8E2F8A9031E4D20A",
+                       "SHA256":  "6CCEED484180F683A0F93275AC40C59D78B195BCE3AA28E203F80EE0C31D3A2B",
+                       "Size":  221639,
+                       "NotesMarkdown":  "- 켤 때 「방화벽 규칙을 걸지 못했습니다 … The specified group does not exist」로 연결되지 않던 문제를 고쳤습니다. 터널 서비스를 서비스 SID와 함께 다시 설치합니다(켤 때 관리자 승인 한 번).",
+                       "NotesHTML":  "\u003cul\u003e\n\u003cli\u003e켤 때 「방화벽 규칙을 걸지 못했습니다 … The specified group does not exist」로 연결되지 않던 문제를 고쳤습니다. 터널 서비스를 서비스 SID와 함께 다시 설치합니다(켤 때 관리자 승인 한 번).\u003c/li\u003e\n\u003c/ul\u003e"
+                   },
+                   {
+                       "PackageId":  "Guha",
+                       "Version":  "0.1.1",
+                       "Type":  "Full",
+                       "FileName":  "Guha-0.1.1-full.nupkg",
+                       "SHA1":  "EAE95323F299436943A92A9ABDEC2C9A05799A33",
+                       "SHA256":  "66441A8483A393C369BEACB499E7FB43E1B42D11D6CA031F3E717F44D2C60006",
+                       "Size":  82126528,
+                       "NotesMarkdown":  "- 켤 때 「방화벽 규칙을 걸지 못했습니다 … The specified group does not exist」로 연결되지 않던 문제를 고쳤습니다. 터널 서비스를 서비스 SID와 함께 다시 설치합니다(켤 때 관리자 승인 한 번).",
+                       "NotesHTML":  "\u003cul\u003e\n\u003cli\u003e켤 때 「방화벽 규칙을 걸지 못했습니다 … The specified group does not exist」로 연결되지 않던 문제를 고쳤습니다. 터널 서비스를 서비스 SID와 함께 다시 설치합니다(켤 때 관리자 승인 한 번).\u003c/li\u003e\n\u003c/ul\u003e"
+                   },
+                   {
+                       "PackageId":  "Guha",
                        "Version":  "0.1.0",
                        "Type":  "Full",
                        "FileName":  "Guha-0.1.0-full.nupkg",
