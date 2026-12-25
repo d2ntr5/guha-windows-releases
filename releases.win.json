@@ -2,6 +2,28 @@
     "Assets":  [
                    {
                        "PackageId":  "Guha",
+                       "Version":  "0.1.6",
+                       "Type":  "Delta",
+                       "FileName":  "Guha-0.1.6-delta.nupkg",
+                       "SHA1":  "FDC7FB895D5A93D07D89FF8A69F629679EC9AD71",
+                       "SHA256":  "4D158B52972C0BA6DCF649CD72162597664BC69D5B8EA014083BF8ABF9171338",
+                       "Size":  172992,
+                       "NotesMarkdown":  "- 켜는 중 팝업에서 지금 단계(예: 「서버 켜기 · 새 IP 받기」)의 ↻ 표시가 돌아갑니다.",
+                       "NotesHTML":  "\u003cul\u003e\n\u003cli\u003e켜는 중 팝업에서 지금 단계(예: 「서버 켜기 · 새 IP 받기」)의 ↻ 표시가 돌아갑니다.\u003c/li\u003e\n\u003c/ul\u003e"
+                   },
+                   {
+                       "PackageId":  "Guha",
+                       "Version":  "0.1.6",
+                       "Type":  "Full",
+                       "FileName":  "Guha-0.1.6-full.nupkg",
+                       "SHA1":  "F316D966D0B967762774ED120FCD5E831EFE330A",
+                       "SHA256":  "DD02FA668405DA97B2B34572475FCFE646CE392B444551D68AF949A5D33CD33E",
+                       "Size":  82128025,
+                       "NotesMarkdown":  "- 켜는 중 팝업에서 지금 단계(예: 「서버 켜기 · 새 IP 받기」)의 ↻ 표시가 돌아갑니다.",
+                       "NotesHTML":  "\u003cul\u003e\n\u003cli\u003e켜는 중 팝업에서 지금 단계(예: 「서버 켜기 · 새 IP 받기」)의 ↻ 표시가 돌아갑니다.\u003c/li\u003e\n\u003c/ul\u003e"
+                   },
+                   {
+                       "PackageId":  "Guha",
                        "Version":  "0.1.5",
                        "Type":  "Delta",
                        "FileName":  "Guha-0.1.5-delta.nupkg",
@@ -21,28 +43,6 @@
                        "Size":  82127901,
                        "NotesMarkdown":  "- 켜진 채 출발지를 바꾸면 「경로를 걸지 못했습니다: Element not found」로 실패하고 옛 출발지에 남던 문제: 새 주소를 걸기 전에 옛 주소를 먼저 내립니다. 켤 때 터널 서비스를 다시 설치합니다(관리자 승인 한 번).",
                        "NotesHTML":  "\u003cul\u003e\n\u003cli\u003e켜진 채 출발지를 바꾸면 「경로를 걸지 못했습니다: Element not found」로 실패하고 옛 출발지에 남던 문제: 새 주소를 걸기 전에 옛 주소를 먼저 내립니다. 켤 때 터널 서비스를 다시 설치합니다(관리자 승인 한 번).\u003c/li\u003e\n\u003c/ul\u003e"
-                   },
-                   {
-                       "PackageId":  "Guha",
-                       "Version":  "0.1.4",
-                       "Type":  "Delta",
-                       "FileName":  "Guha-0.1.4-delta.nupkg",
-                       "SHA1":  "49BCED754433243E22F2E274DA71D0405331D2E4",
-                       "SHA256":  "A5AD28B9454379507DE7601201D51FDF118154F99626DBB93E216E8640F03DAC",
-                       "Size":  157246,
-                       "NotesMarkdown":  "- 켜진 채 출발지를 바꾸면(예: 오리건 → 서울) 「연결됨」인데 인터넷이 끊기던 문제: 출발지마다 터널 주소 · DNS가 다른데 서버만 바꾸고 옛 주소를 그대로 썼습니다. 갈아탈 때 주소 · 경로 · DNS까지 새 서버 값으로 다시 겁니다. 켤 때 터널 서비스를 다시 설치합니다(관리자 승인 한 번).",
-                       "NotesHTML":  "\u003cul\u003e\n\u003cli\u003e켜진 채 출발지를 바꾸면(예: 오리건 → 서울) 「연결됨」인데 인터넷이 끊기던 문제: 출발지마다 터널 주소 · DNS가 다른데 서버만 바꾸고 옛 주소를 그대로 썼습니다. 갈아탈 때 주소 · 경로 · DNS까지 새 서버 값으로 다시 겁니다. 켤 때 터널 서비스를 다시 설치합니다(관리자 승인 한 번).\u003c/li\u003e\n\u003c/ul\u003e"
-                   },
-                   {
-                       "PackageId":  "Guha",
-                       "Version":  "0.1.4",
-                       "Type":  "Full",
-                       "FileName":  "Guha-0.1.4-full.nupkg",
-                       "SHA1":  "919D5389C6E2D2325186F67712A4840489D37EFD",
-                       "SHA256":  "52FC17DABCBB8D01D61A5682982EFBA24D3C2D71A51F4C371EF50AF06EB8C1FE",
-                       "Size":  82127785,
-                       "NotesMarkdown":  "- 켜진 채 출발지를 바꾸면(예: 오리건 → 서울) 「연결됨」인데 인터넷이 끊기던 문제: 출발지마다 터널 주소 · DNS가 다른데 서버만 바꾸고 옛 주소를 그대로 썼습니다. 갈아탈 때 주소 · 경로 · DNS까지 새 서버 값으로 다시 겁니다. 켤 때 터널 서비스를 다시 설치합니다(관리자 승인 한 번).",
-                       "NotesHTML":  "\u003cul\u003e\n\u003cli\u003e켜진 채 출발지를 바꾸면(예: 오리건 → 서울) 「연결됨」인데 인터넷이 끊기던 문제: 출발지마다 터널 주소 · DNS가 다른데 서버만 바꾸고 옛 주소를 그대로 썼습니다. 갈아탈 때 주소 · 경로 · DNS까지 새 서버 값으로 다시 겁니다. 켤 때 터널 서비스를 다시 설치합니다(관리자 승인 한 번).\u003c/li\u003e\n\u003c/ul\u003e"
                    }
                ]
 }
