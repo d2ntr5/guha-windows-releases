@@ -2,6 +2,28 @@
     "Assets":  [
                    {
                        "PackageId":  "Guha",
+                       "Version":  "0.1.3",
+                       "Type":  "Delta",
+                       "FileName":  "Guha-0.1.3-delta.nupkg",
+                       "SHA1":  "325199D8E6ED7C916E493F34710554DAE6796423",
+                       "SHA256":  "80754234C56826D8F9111138BF0CBCB4DC98E1286D19BC2E021BB9DB532E654A",
+                       "Size":  159173,
+                       "NotesMarkdown":  "- 「연결됨」인데 사이트가 열리지 않던 문제: 터널 경로를 걸 때 Windows가 만든 「내 터널 주소 받기」 경로까지 지워져 서버에서 돌아온 답을 Windows가 버렸습니다. WireGuard 공식 앱과 같은 순서(경로 먼저, 주소 나중)로 겁니다. 켤 때 터널 서비스를 다시 설치합니다(관리자 승인 한 번).",
+                       "NotesHTML":  "\u003cul\u003e\n\u003cli\u003e「연결됨」인데 사이트가 열리지 않던 문제: 터널 경로를 걸 때 Windows가 만든 「내 터널 주소 받기」 경로까지 지워져 서버에서 돌아온 답을 Windows가 버렸습니다. WireGuard 공식 앱과 같은 순서(경로 먼저, 주소 나중)로 겁니다. 켤 때 터널 서비스를 다시 설치합니다(관리자 승인 한 번).\u003c/li\u003e\n\u003c/ul\u003e"
+                   },
+                   {
+                       "PackageId":  "Guha",
+                       "Version":  "0.1.3",
+                       "Type":  "Full",
+                       "FileName":  "Guha-0.1.3-full.nupkg",
+                       "SHA1":  "2E17D09430FCC910CCB8777CB9D5AA5E390275E4",
+                       "SHA256":  "9480F578F0FF6DF22241FD8B5502E2471AAC9A491B7142D2CBA5E1BEC7C60592",
+                       "Size":  82127563,
+                       "NotesMarkdown":  "- 「연결됨」인데 사이트가 열리지 않던 문제: 터널 경로를 걸 때 Windows가 만든 「내 터널 주소 받기」 경로까지 지워져 서버에서 돌아온 답을 Windows가 버렸습니다. WireGuard 공식 앱과 같은 순서(경로 먼저, 주소 나중)로 겁니다. 켤 때 터널 서비스를 다시 설치합니다(관리자 승인 한 번).",
+                       "NotesHTML":  "\u003cul\u003e\n\u003cli\u003e「연결됨」인데 사이트가 열리지 않던 문제: 터널 경로를 걸 때 Windows가 만든 「내 터널 주소 받기」 경로까지 지워져 서버에서 돌아온 답을 Windows가 버렸습니다. WireGuard 공식 앱과 같은 순서(경로 먼저, 주소 나중)로 겁니다. 켤 때 터널 서비스를 다시 설치합니다(관리자 승인 한 번).\u003c/li\u003e\n\u003c/ul\u003e"
+                   },
+                   {
+                       "PackageId":  "Guha",
                        "Version":  "0.1.2",
                        "Type":  "Delta",
                        "FileName":  "Guha-0.1.2-delta.nupkg",
@@ -21,28 +43,6 @@
                        "Size":  82127667,
                        "NotesMarkdown":  "- 「연결됨」인데 인터넷이 되지 않던 문제(받음 0 · 보냄만 수 GB): 서버로 가는 WireGuard 통신이 터널 안으로 다시 들어가 맴돌았습니다. 그 통신을 평소 인터페이스에 묶는 동작을 터널이 열린 뒤에 하도록 고쳤습니다. 켤 때 터널 서비스를 다시 설치합니다(관리자 승인 한 번).\n- 「터널 서비스 설치」 확인 창이 다른 창 뒤에 숨어 팝업이 「준비하는 중」에서 멈춘 것처럼 보이던 문제: 확인 창을 맨 앞에 띄웁니다.",
                        "NotesHTML":  "\u003cul\u003e\n\u003cli\u003e「연결됨」인데 인터넷이 되지 않던 문제(받음 0 · 보냄만 수 GB): 서버로 가는 WireGuard 통신이 터널 안으로 다시 들어가 맴돌았습니다. 그 통신을 평소 인터페이스에 묶는 동작을 터널이 열린 뒤에 하도록 고쳤습니다. 켤 때 터널 서비스를 다시 설치합니다(관리자 승인 한 번).\u003c/li\u003e\n\u003cli\u003e「터널 서비스 설치」 확인 창이 다른 창 뒤에 숨어 팝업이 「준비하는 중」에서 멈춘 것처럼 보이던 문제: 확인 창을 맨 앞에 띄웁니다.\u003c/li\u003e\n\u003c/ul\u003e"
-                   },
-                   {
-                       "PackageId":  "Guha",
-                       "Version":  "0.1.1",
-                       "Type":  "Delta",
-                       "FileName":  "Guha-0.1.1-delta.nupkg",
-                       "SHA1":  "DCBDA278FE1CE5764E2386AA8E2F8A9031E4D20A",
-                       "SHA256":  "6CCEED484180F683A0F93275AC40C59D78B195BCE3AA28E203F80EE0C31D3A2B",
-                       "Size":  221639,
-                       "NotesMarkdown":  "- 켤 때 「방화벽 규칙을 걸지 못했습니다 … The specified group does not exist」로 연결되지 않던 문제를 고쳤습니다. 터널 서비스를 서비스 SID와 함께 다시 설치합니다(켤 때 관리자 승인 한 번).",
-                       "NotesHTML":  "\u003cul\u003e\n\u003cli\u003e켤 때 「방화벽 규칙을 걸지 못했습니다 … The specified group does not exist」로 연결되지 않던 문제를 고쳤습니다. 터널 서비스를 서비스 SID와 함께 다시 설치합니다(켤 때 관리자 승인 한 번).\u003c/li\u003e\n\u003c/ul\u003e"
-                   },
-                   {
-                       "PackageId":  "Guha",
-                       "Version":  "0.1.1",
-                       "Type":  "Full",
-                       "FileName":  "Guha-0.1.1-full.nupkg",
-                       "SHA1":  "EAE95323F299436943A92A9ABDEC2C9A05799A33",
-                       "SHA256":  "66441A8483A393C369BEACB499E7FB43E1B42D11D6CA031F3E717F44D2C60006",
-                       "Size":  82126528,
-                       "NotesMarkdown":  "- 켤 때 「방화벽 규칙을 걸지 못했습니다 … The specified group does not exist」로 연결되지 않던 문제를 고쳤습니다. 터널 서비스를 서비스 SID와 함께 다시 설치합니다(켤 때 관리자 승인 한 번).",
-                       "NotesHTML":  "\u003cul\u003e\n\u003cli\u003e켤 때 「방화벽 규칙을 걸지 못했습니다 … The specified group does not exist」로 연결되지 않던 문제를 고쳤습니다. 터널 서비스를 서비스 SID와 함께 다시 설치합니다(켤 때 관리자 승인 한 번).\u003c/li\u003e\n\u003c/ul\u003e"
                    }
                ]
 }
